@@ -1,11 +1,3 @@
-# Numerical-Analysis
-Numerical Analysis by Randhir Kumar
----
-layout: default
-title: "Mathematics: Numerical Analysis"
-permalink: /mathematics/numerical-analysis/
----
-
 # Mathematics: Numerical Analysis
 
 Numerical analysis focuses on algorithms that approximate solutions to continuous mathematical problems—root finding, interpolation, numerical differentiation/integration, linear systems, and differential equations—when closed-form analytical solutions are impractical.
